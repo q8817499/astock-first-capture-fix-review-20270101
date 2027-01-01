@@ -1,0 +1,107 @@
+{
+  "run_at": "2027-01-01 16:12:20",
+  "overall": "PASS",
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "results": [
+    {
+      "id": "T01",
+      "name": "bat_exit_code_propagates_python_failure",
+      "result": "PASS",
+      "exit_code": null,
+      "detail": null
+    },
+    {
+      "id": "T02",
+      "name": "bat_exit_code_propagates_python_success",
+      "result": "PASS",
+      "exit_code": null,
+      "detail": null
+    },
+    {
+      "id": "T03",
+      "name": "vbs_call_and_exit_code_lines_present",
+      "result": "PASS",
+      "exit_code": null,
+      "detail": null
+    },
+    {
+      "id": "T04",
+      "name": "valid_scored_collection",
+      "result": "PASS",
+      "exit_code": 0,
+      "detail": null
+    },
+    {
+      "id": "T05",
+      "name": "upstream_task_failure_blocks_collection",
+      "result": "PASS",
+      "exit_code": 2,
+      "detail": null
+    },
+    {
+      "id": "T06",
+      "name": "stale_sources_blocked",
+      "result": "PASS",
+      "exit_code": 2,
+      "detail": null
+    },
+    {
+      "id": "T07",
+      "name": "valid_empty_collection",
+      "result": "PASS",
+      "exit_code": 0,
+      "detail": null
+    },
+    {
+      "id": "T08",
+      "name": "collect_error_partial_snapshot",
+      "result": "PASS",
+      "exit_code": 4,
+      "detail": null
+    },
+    {
+      "id": "T09",
+      "name": "duplicate_run_blocked",
+      "result": "PASS",
+      "exit_code": 3,
+      "detail": null
+    },
+    {
+      "id": "T10",
+      "name": "drift_check_pass",
+      "result": "PASS",
+      "exit_code": 0,
+      "detail": null
+    },
+    {
+      "id": "T11",
+      "name": "drift_check_detects_source_change",
+      "result": "PASS",
+      "exit_code": 3,
+      "detail": null
+    },
+    {
+      "id": "T12",
+      "name": "skipgates_blocks_formal_write",
+      "result": "PASS",
+      "exit_code": 2,
+      "detail": null
+    },
+    {
+      "id": "T13",
+      "name": "skipgates_allows_dryrun",
+      "result": "PASS",
+      "exit_code": 0,
+      "detail": null
+    },
+    {
+      "id": "T14",
+      "name": "drift_check_not_verifiable_without_capture",
+      "result": "PASS",
+      "exit_code": 2,
+      "detail": null
+    }
+  ]
+}
