@@ -1,11 +1,12 @@
 @echo off
-echo [1/4] 鱼头评分(仅决策日)
-python "C:\Users\西早\AStockMA20\fish_score_batch.py" --mode daily
-echo fish daily end (exit %errorlevel%)
-echo [2/4] ...
-if exist "C:\Users\西早\AStockMA20\fish_score_build_report.py" python "C:\Users\西早\AStockMA20\fish_score_build_report.py"
-echo [3/4] 生成鱼头计划并发送
-python "C:\Users\西早\AStockMA20\fish_head_mail.py" --auto
-set RC=%errorlevel%
-echo [4/4] fish score done (exit %RC%)
+chcp 65001 >nul
+cd /d "%~dp0"
+set "PY=%LOCALAPPDATA%\Programs\Python\Python312\python.exe"
+if not exist "%PY%" set "PY=python"
+if not exist "output\fish_score" mkdir "output\fish_score"
+
+echo ==== %date% %time% fish daily start ==== >> "output\fish_score\cron.log"
+"%PY%" -u "tools\run_fish_daily.py" >> "output\fish_score\cron.log" 2>&1
+set "RC=%ERRORLEVEL%"
+echo ==== %date% %time% fish daily end (exit %RC%) ==== >> "output\fish_score\cron.log"
 exit /b %RC%
