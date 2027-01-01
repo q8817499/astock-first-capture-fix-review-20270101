@@ -1,0 +1,23 @@
+{
+  "verified_at": "2027-01-01 16:12:20",
+  "verification_type": "READ_ONLY_POST_FIX_BASELINE_CHECK",
+  "production_files_modified_by_this_task": [],
+  "no_production_write_attestation": "本轮仅在 FIRST_CAPTURE_PRECONDITION_FIX_01 内创建/修改文件并运行离线夹具；未执行首采脚本、生产任务或生产脚本；未调用外部 API；未修改计划任务。",
+  "baseline_production_files": [
+    {"name": "12-鱼头评分邮件.bat", "path": "C:\\Users\\西早\\AStockMA20\\12-鱼头评分邮件.bat", "baseline_sha256": "58DA1B1FD7494B9EB268DE1BE00BF1FD406EF94F84B60E2F2ED45F8E859E6EC7", "current_sha256": "58DA1B1FD7494B9EB268DE1BE00BF1FD406EF94F84B60E2F2ED45F8E859E6EC7", "match": true},
+    {"name": "run_hidden.vbs", "path": "C:\\Users\\西早\\AStockMA20\\run_hidden.vbs", "baseline_sha256": "2E8BD3972E65CB1A947B1670D138A689F6DC0EA62595E3B0A010189B3DA49717", "current_sha256": "2E8BD3972E65CB1A947B1670D138A689F6DC0EA62595E3B0A010189B3DA49717", "match": true},
+    {"name": "first_collect.ps1", "path": "C:\\Users\\西早\\AStockMA20_DQI_LAB\\POST_HOC_EXPERIMENT_01\\forward_samples\\_tools\\first_collect.ps1", "baseline_sha256": "6E0C192C1D06041B3857184A3C085FCA8A1B4BCC1219FE1BC400D588A5E1E009", "current_sha256": "6E0C192C1D06041B3857184A3C085FCA8A1B4BCC1219FE1BC400D588A5E1E009", "match": true},
+    {"name": "top12_extract.py", "path": "C:\\Users\\西早\\AStockMA20_DQI_LAB\\POST_HOC_EXPERIMENT_01\\forward_samples\\_tools\\top12_extract.py", "baseline_sha256": "B9F17C8A01FD67ABE39C1BD9163B2724869BB8F74B77FB5B5075D4F1A4036529", "current_sha256": "B9F17C8A01FD67ABE39C1BD9163B2724869BB8F74B77FB5B5075D4F1A4036529", "match": true},
+    {"name": "v1v2_snapshot.py", "path": "C:\\Users\\西早\\AStockMA20_DQI_LAB\\POST_HOC_EXPERIMENT_01\\forward_samples\\_tools\\v1v2_snapshot.py", "baseline_sha256": "DB3EDE115111888BBB90A5109EA0A73CB91E3DED58B103103D771A6313CA5278", "current_sha256": "DB3EDE115111888BBB90A5109EA0A73CB91E3DED58B103103D771A6313CA5278", "match": true}
+  ],
+  "design_docs": [
+    {"name": "PHASE2_PROD_DEPLOYMENT_APPROVAL_PLAN.md", "bytes": 48079, "sha256": "CA8FF1DF479FDEB81AC2FFC4C19D81C8884D725F283375C721BA7FE2615C277A", "expected_sha256": "CA8FF1DF479FDEB81AC2FFC4C19D81C8884D725F283375C721BA7FE2615C277A", "match": true},
+    {"name": "PHASE2_EXECUTION_NOTES_ADDENDUM.md", "bytes": 3315, "sha256": "794B77B67A474183902B7A8776C73167A9A18BE0EA4FA78CDFB33AB643607FA3", "expected_sha256": "794B77B67A474183902B7A8776C73167A9A18BE0EA4FA78CDFB33AB643607FA3", "match": true}
+  ],
+  "scheduled_tasks_readonly_snapshot": [
+    {"task_name": "AStock-ForwardSample-FirstCapture-20270104", "state": "Ready", "last_run_time": "1999-11-30 00:00:00", "last_task_result": 267011, "next_run_time": "2027-01-04 18:20:20"},
+    {"task_name": "AStock-FishScore-DailyMail", "state": "Ready", "last_run_time": "2026-12-31 20:30:30", "last_task_result": 0, "next_run_time": "2027-01-01 18:10:10"}
+  ],
+  "official_forward_samples": {"path": "C:\\Users\\西早\\AStockMA20_DQI_LAB\\POST_HOC_EXPERIMENT_01\\forward_samples", "date_20270104_dir_exists": false, "modified_by_this_task": false},
+  "frozen_memory_opt": {"path": "C:\\Users\\西早\\AStockMA20_DQI_LAB\\MEMORY_OPT_PHASE2\\runs\\optimized", "writes_performed_by_this_task": false}
+}
