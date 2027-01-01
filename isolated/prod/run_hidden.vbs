@@ -20,7 +20,7 @@ End If
 cmd = """" & WScript.Arguments(0) & """"
 For i = 1 To WScript.Arguments.Count - 1
     arg = CStr(WScript.Arguments(i))
-    cmd = cmd & " """" & Replace(arg, """"", "\"""") & """""
+    cmd = cmd & " """ & Replace(arg, """", "\""") & """"
 Next
 
 WScript.Quit sh.Run(cmd, 0, True)
